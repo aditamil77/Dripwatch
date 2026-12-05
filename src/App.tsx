@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { ThreeCanvas } from './components/ThreeCanvas';
 import { LeftSidebar } from './components/LeftSidebar';
 import { RightSidebar, DetectionEventLog } from './components/RightSidebar';
@@ -867,6 +868,7 @@ export default function App() {
         onStartGuidedTour={startGuidedTour}
       />
 
+      <Analytics />
     </div>
   );
 }
